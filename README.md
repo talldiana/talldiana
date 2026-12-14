@@ -1,6 +1,6 @@
 ### Hi, I'm Diana
 
-I have a background in physiotherapy, currently an informatics student at IMC Krems, Austria. I'm interested in **medical technology**: imaging, rehabilitation robotics and health software, where clinical knowledge meets code.
+I have a background in physiotherapy, currently an informatics student at IMC Krems, Austria. 
 
 **Currently working on**
 - [**rPPG**](https://github.com/talldiana/rppg): measuring heart rate from a webcam with computer vision (Python, OpenCV, MediaPipe)
